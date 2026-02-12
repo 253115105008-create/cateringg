@@ -58,15 +58,16 @@
     <div class="container">
         <h2>Catering Service Booking</h2>
 
-        <form>
+        <!-- Updated form with Formspree action -->
+        <form action="https://formspree.io/f/mgolawvy" method="POST">
             <label>Name:</label>
-            <input type="text" placeholder="Enter your name" required>
+            <input type="text" name="name" placeholder="Enter your name" required>
 
             <label>Phone Number:</label>
-            <input type="tel" placeholder="Enter your phone number" required>
+            <input type="tel" name="phone" placeholder="Enter your phone number" required>
 
             <label>Address:</label>
-            <textarea rows="3" placeholder="Enter your address" required></textarea>
+            <textarea name="address" rows="3" placeholder="Enter your address" required></textarea>
 
             <button type="submit">Submit</button>
         </form>
